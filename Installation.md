@@ -1,9 +1,9 @@
-This the installation page of hah
+This the installation page of hah.
 #Getting started.
-Here's how to get started. For alternative methods go [[here Installation#alternative-methods]]
-#Contribute
+Here's how to get started. For alternative methods go [[here Installation#alternative-methods]].
+#Contribute.
 For contributions see the [[Contributing]] guide.
-#Alternative methods
+#Alternative methods.
 Here is the list of alternative installation methods.
 
 1. Installusing [git clone](https://git-scm.com/docs/git-clone)
